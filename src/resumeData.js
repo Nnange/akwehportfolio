@@ -2,11 +2,11 @@
 const resumeData = {
   imagebaseurl: "https://nnange.github.io/",
   name: "Nnange Awong",
-  role: "Software Developer | AI Enthusiast",
+  role: "Software Developer | AI Enthusiast | IT Operations | Cloud Infrastructure",
   linkedinId: "Your LinkedIn Id",
   skypeid: "Your skypeid",
   roleDescription:
-    " I like dabbling in various parts of frontend/backend development and like to learn about new technologies, write technical articles or simply play games in my free time.",
+    " I like dabbling in various parts of frontend/backend development and like to learn about new technologies, write technical articles or simply play games in my free time. Also I am strongly interested in AI and homelabing.",
   socialLinks: [
     {
       name: "linkedin",
@@ -25,12 +25,9 @@ const resumeData = {
     },
   ],
   aboutme:
-    "I hold a BSc in Communication and Information Engineering and am currently pursuing an MSc in Information Engineering and Computer" + 
-    "Science at Rhein-Waal University of Applied Sciences. " + 
-    "My background blends communication technologies with advanced computing, equipping me with a solid foundation in both fields. "+
-    "Furthermore, I am self-taught Full Stack Web Developer, currently diving deeper into cloud engineering and IT system operations. "+
-    "I believe that to be successful in life, one needs to be obsessive about their dreams and keep working towards them.",
-    /*I am passionate about developing innovative solutions at the intersection of these disciplines */
+    "I hold an Msc in Information Engineering and Computer Science from Rhein-Waal University of Applied Sciences. " +
+    "My experience spans software development, IT operations, cloud infrastructure, and DevOps, giving me a broad, practical perspective on how technology can solve real problems. " +
+    "I enjoy learning new tools, understanding how systems work, and turning complex challenges into clear, useful solutions. Curiosity, adaptability, and thoughtful collaboration guide the way I work and grow.",
   address: "Duisburg, Germany",
   website: "https://www.awongnnange.com",
   education: [
@@ -38,9 +35,9 @@ const resumeData = {
       UniversityName: "Rhein-Waal University of Applied Sciences",
       specialization: "Information Engineering and Computer Science (MSc)",
       MonthOfPassing: "Sept 2024",
-      YearOfPassing:  "present",
-      duration: "Ongoing",
-      Achievements:   "• Present",
+      YearOfPassing:  "Nov 2026",
+      duration: "2 years",
+      Achievements:   "MSc Information Engineering and Computer Science",
     },
     {
       UniversityName: "Rhein-Waal University of Applied Sciences",
